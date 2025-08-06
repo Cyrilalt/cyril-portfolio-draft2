@@ -1,0 +1,17 @@
+# Node build artifacts
+node_modules
+npm-debug.log
+
+# Local development
+*.env
+*.dev
+.DS_Store
+*.txt
+*.scss
+update.ejs
+new.ejs
+settings.ejs
+
+# Docker
+Dockerfile
+docker-compose.yml
