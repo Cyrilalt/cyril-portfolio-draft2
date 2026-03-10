@@ -1,7 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
 footer {
   padding: 20px 30px;
-  background: #6369D1;
+  background: #6369d1;
   color: #fefefe;
 }
 footer main.footer-main {
@@ -75,12 +75,15 @@ html {
   box-sizing: border-box;
 }
 
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: inherit;
   transition: all 300ms ease-in-out;
 }
 
-html, body {
+html,
+body {
   overflow-x: hidden;
   width: 100dvw !important;
 }
@@ -109,7 +112,12 @@ body.burger .mobile_menu {
 body.burger .mobile_menu a {
   opacity: 1;
 }
-body.burger .hero, body.burger .services, body.burger .about, body.burger .qualifications, body.burger .projects, body.burger .lost-404 {
+body.burger .hero,
+body.burger .services,
+body.burger .about,
+body.burger .qualifications,
+body.burger .projects,
+body.burger .lost-404 {
   opacity: 0.6;
 }
 body.pop .popUp {
@@ -121,7 +129,11 @@ body.pop .popUp {
     width: 300px;
   }
 }
-body.pop .hero, body.pop .services, body.pop .about, body.pop .qualifications, body.pop .projects {
+body.pop .hero,
+body.pop .services,
+body.pop .about,
+body.pop .qualifications,
+body.pop .projects {
   opacity: 0.6;
 }
 
@@ -137,21 +149,21 @@ a i {
   font-family: "Rubik", sans-serif;
   border-radius: 30px;
   color: #fefefe;
-  background: #6369D1;
+  background: #6369d1;
   padding: 15px 30px;
   font-weight: 600;
-  border: 1px solid #6369D1;
+  border: 1px solid #6369d1;
 }
 .cta i {
   font-size: 24px;
   color: #fefefe;
 }
 .cta:hover {
-  color: #6369D1;
+  color: #6369d1;
   background: #fefefe;
 }
 .cta:hover i {
-  color: #6369D1;
+  color: #6369d1;
 }
 @media (max-width: 800px) {
   .cta {
@@ -164,23 +176,28 @@ a i {
   align-items: center;
 }
 
-.hero .texts .links, .about .description .texts .links {
+.hero .texts .links,
+.about .description .texts .links {
   margin-top: 30px;
 }
-.hero .texts .links .cta.resume, .about .description .texts .links .cta.resume {
-  color: #2D314D;
-  border-color: #2D314D;
+.hero .texts .links .cta.resume,
+.about .description .texts .links .cta.resume {
+  color: #2d314d;
+  border-color: #2d314d;
   background: rgba(254, 254, 254, 0);
   margin-left: 30px;
 }
-.hero .texts .links .cta.resume i, .about .description .texts .links .cta.resume i {
-  color: #2D314D;
+.hero .texts .links .cta.resume i,
+.about .description .texts .links .cta.resume i {
+  color: #2d314d;
 }
-.hero .texts .links .cta.resume:hover, .about .description .texts .links .cta.resume:hover {
-  background: #2D314D;
+.hero .texts .links .cta.resume:hover,
+.about .description .texts .links .cta.resume:hover {
+  background: #2d314d;
   color: #fefefe;
 }
-.hero .texts .links .cta.resume:hover i, .about .description .texts .links .cta.resume:hover i {
+.hero .texts .links .cta.resume:hover i,
+.about .description .texts .links .cta.resume:hover i {
   color: #fefefe;
 }
 
@@ -195,14 +212,14 @@ a i {
   flex-direction: column;
   background: #fefefe;
   border-radius: 20px;
-  box-shadow: 0px 0px 10px 0px #2D314D;
+  box-shadow: 0px 0px 10px 0px #2d314d;
 }
 .popUp h2 {
   color: #1e1e1e;
 }
 .popUp a {
   align-self: flex-start;
-  color: #2D314D;
+  color: #2d314d;
 }
 .popUp a i {
   font-size: 32px;
@@ -210,7 +227,8 @@ a i {
 .popUp p {
   text-align: center;
 }
-.popUp h2, .popUp p {
+.popUp h2,
+.popUp p {
   margin: 10px 0px;
 }
 .popUp main {
@@ -228,7 +246,15 @@ a i {
   }
 }
 
-nav, .hero main, .services main, .about .description, .about .skills, .qualifications main, .projects main, .footer main, .lost-404 main {
+nav,
+.hero main,
+.services main,
+.about .description,
+.about .skills,
+.qualifications main,
+.projects main,
+.footer main,
+.lost-404 main {
   max-width: 1500px;
 }
 
@@ -239,7 +265,7 @@ nav {
   padding: 20px 30px;
   border-radius: 20px;
   background: #fefefe;
-  border: 1px solid #EAE9EC;
+  border: 1px solid #eae9ec;
   width: 90%;
   top: 20px;
   transform: translate(6%, 0px);
@@ -250,14 +276,14 @@ nav .lft img {
   margin-right: 3rem;
 }
 nav .lft .nav_links a {
-  color: #2D314D;
+  color: #2d314d;
   font-weight: 500;
 }
 nav .lft .nav_links a:not(:last-child) {
   margin-right: 15px;
 }
 nav .lft .nav_links a:hover {
-  color: #6369D1;
+  color: #6369d1;
 }
 nav #hamburger {
   display: none;
@@ -267,7 +293,7 @@ nav #hamburger > span {
   display: block;
   width: 26px;
   height: 2px;
-  background-color: #2D314D;
+  background-color: #2d314d;
   transition: all 300ms ease-in-out;
   transform-origin: 3px 1px;
 }
@@ -279,7 +305,8 @@ nav #hamburger > span:not(:last-child) {
     height: 50px;
     margin-right: 0px;
   }
-  nav .lft .nav_links, nav .cta {
+  nav .lft .nav_links,
+  nav .cta {
     display: none;
   }
   nav #hamburger {
@@ -303,7 +330,7 @@ nav #hamburger > span:not(:last-child) {
   align-items: center;
   justify-content: center;
   padding: 0px;
-  background: #2D314D;
+  background: #2d314d;
   font-weight: 500;
   z-index: -1;
   transition: all 300ms ease-in-out;
@@ -328,14 +355,17 @@ nav #hamburger > span:not(:last-child) {
   margin-top: 10px;
 }
 
-.hero, .services, .about {
+.hero,
+.services,
+.about {
   transition: all 300ms ease-in-out;
 }
 
-.hero, .lost-404 {
+.hero,
+.lost-404 {
   justify-content: center;
   padding: 12rem 40px 50px;
-  background-image: linear-gradient(to right, #fefefe, #DFDCA0);
+  background-image: linear-gradient(to right, #fefefe, #dfdca0);
 }
 .hero main {
   display: grid;
@@ -355,9 +385,9 @@ nav #hamburger > span:not(:last-child) {
   content: "";
   position: absolute;
   width: 100%;
-  border: solid 4px #6369D1;
+  border: solid 4px #6369d1;
   border-radius: 50%;
-  border-color: #6369D1 transparent transparent transparent;
+  border-color: #6369d1 transparent transparent transparent;
   bottom: -30px;
   left: 0;
   height: 40px;
@@ -369,11 +399,11 @@ nav #hamburger > span:not(:last-child) {
   margin-right: 20px;
 }
 .hero .texts .socials a i {
-  color: #2D314D;
+  color: #2d314d;
   font-size: 30px;
 }
 .hero .texts .socials a i:hover {
-  color: #6369D1;
+  color: #6369d1;
 }
 .hero .illustration {
   justify-content: flex-end;
@@ -447,7 +477,9 @@ nav #hamburger > span:not(:last-child) {
   margin: 10px 0px 0px;
 }
 
-.lost-404 main a {text-decoration: underline;}
+.lost-404 main a {
+  text-decoration: underline;
+}
 
 @media (max-width: 800px) {
   .lost-404 main h1 {
@@ -463,7 +495,7 @@ nav #hamburger > span:not(:last-child) {
   padding: 20px;
   justify-content: center;
   color: #fefefe;
-  background: #6369D1;
+  background: #6369d1;
   font-size: 25px;
 }
 .services main {
@@ -496,7 +528,7 @@ nav #hamburger > span:not(:last-child) {
   display: block;
   height: 80px;
   -o-object-fit: contain;
-     object-fit: contain;
+  object-fit: contain;
 }
 @media (max-width: 800px) {
   .services h2 {
@@ -524,9 +556,9 @@ nav #hamburger > span:not(:last-child) {
   content: "";
   position: absolute;
   width: 100%;
-  border: solid 4px #6369D1;
+  border: solid 4px #6369d1;
   border-radius: 50%;
-  border-color: #6369D1 transparent transparent transparent;
+  border-color: #6369d1 transparent transparent transparent;
   bottom: -8px;
   left: 0;
   height: 15px;
@@ -534,7 +566,8 @@ nav #hamburger > span:not(:last-child) {
 .about h3 {
   margin: 0px 0px 10px;
 }
-.about h2, .about h3 {
+.about h2,
+.about h3 {
   font-size: 32px;
   font-weight: 600;
 }
@@ -575,8 +608,10 @@ nav #hamburger > span:not(:last-child) {
 .about .skills ul.container li:not(:first-child) {
   padding-top: 20px;
 }
-.about .skills ul.container li::marker, .about .skills ul.container li p, .about .skills ul.container li h4 {
-  color: #2D314D;
+.about .skills ul.container li::marker,
+.about .skills ul.container li p,
+.about .skills ul.container li h4 {
+  color: #2d314d;
 }
 .about .skills ul.container li .content {
   display: grid;
@@ -591,7 +626,7 @@ nav #hamburger > span:not(:last-child) {
   font-size: 18px;
   margin: 0px 30px 0px 0px;
   font-weight: 500;
-  color: #5A5A5A;
+  color: #5a5a5a;
 }
 .about .skills ul.container li .content .info {
   justify-content: space-between;
@@ -609,7 +644,7 @@ nav #hamburger > span:not(:last-child) {
 }
 .about .skills ul.container li .content .info i.bx-minus {
   transition: all 150ms ease-in-out;
-  color: #6369D1;
+  color: #6369d1;
   display: none;
 }
 .about .skills ul.container li .content .details {
@@ -621,8 +656,9 @@ nav #hamburger > span:not(:last-child) {
   height: 0px;
   transition: all 200ms ease-in-out;
 }
-.about .skills ul.container li .content .details p, .about .skills ul.container li .content .details i {
-  color: #6369D1;
+.about .skills ul.container li .content .details p,
+.about .skills ul.container li .content .details i {
+  color: #6369d1;
 }
 .about .skills ul.container li .content .details p {
   margin: 0px 0px 0px 20px;
@@ -631,8 +667,9 @@ nav #hamburger > span:not(:last-child) {
   font-size: 20px;
   font-weight: bold;
 }
-.about .skills ul.container li.active::marker, .about .skills ul.container li.active h4 {
-  color: #6369D1;
+.about .skills ul.container li.active::marker,
+.about .skills ul.container li.active h4 {
+  color: #6369d1;
 }
 .about .skills ul.container li.active .info i.bx-minus {
   display: block;
@@ -649,15 +686,23 @@ nav #hamburger > span:not(:last-child) {
   .about {
     padding: 20px;
   }
-  .about h2, .about h3 {
+  .about h2,
+  .about h3 {
     font-size: 25px;
   }
   .about .description {
     grid-template-columns: repeat(1, 1fr);
     margin-top: 20px;
-  }
-  .about .description h3, .about .description p {
     text-align: center;
+  }
+  .about .description .texts {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .about .description .texts p {
+    font-size: 15px;
+    margin: 5px 0px 0px;
   }
   .about .description h3 {
     margin: 15px 0px 0px;
@@ -699,7 +744,7 @@ nav #hamburger > span:not(:last-child) {
 }
 
 .qualifications {
-  background: #6369D1;
+  background: #6369d1;
   padding: 10px 0px;
   flex-direction: column;
   color: #fefefe;
@@ -732,7 +777,7 @@ nav #hamburger > span:not(:last-child) {
   height: 100%;
   max-height: 38rem;
   -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 .qualifications main .mobile-img {
   display: none;
@@ -745,7 +790,7 @@ nav #hamburger > span:not(:last-child) {
   font-weight: 600;
 }
 .qualifications main .stack a {
-  color: #D7D7D7;
+  color: #d7d7d7;
   text-decoration: underline;
 }
 .qualifications main .stack a:hover {
@@ -761,7 +806,7 @@ nav #hamburger > span:not(:last-child) {
   font-style: italic;
 }
 .qualifications main .stack .date {
-  color: #D7D7D7;
+  color: #d7d7d7;
 }
 .qualifications main .stack:last-child .item:not(:last-child) {
   margin-bottom: 40px;
@@ -797,10 +842,10 @@ nav #hamburger > span:not(:last-child) {
 
 .projects {
   flex-direction: column;
-  margin: 30px 0px 10rem;
+  margin: 30px 0px 5rem;
 }
 .projects main {
-  width: 80%;
+  width: 90%;
 }
 .projects h2 {
   display: inline-block;
@@ -812,16 +857,16 @@ nav #hamburger > span:not(:last-child) {
   content: "";
   position: absolute;
   width: 100%;
-  border: solid 5px #6369D1;
+  border: solid 5px #6369d1;
   border-radius: 50%;
-  border-color: #6369D1 transparent transparent transparent;
+  border-color: #6369d1 transparent transparent transparent;
   bottom: -18px;
   left: 0;
   height: 23px;
 }
 @media (max-width: 800px) {
   .projects {
-    margin: 15px 0px 10rem;
+    margin: 15px 0px 2rem;
   }
   .projects main {
     width: 100%;
@@ -836,28 +881,36 @@ nav #hamburger > span:not(:last-child) {
 }
 
 .cardSwipper {
-  width: 80%;
-  height: 450px;
+  width: 100%;
+  height: 31rem;
 }
 .cardSwipper .card-swiper-slide {
-  display: grid;
+  display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  grid-template-columns: repeat(2, 1fr);
   gap: 10px;
   border-radius: 18px;
   padding: 20px;
   color: #fff;
+  height: 30rem;
+}
+
+.cardSwipper .card-swiper-slide .texts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
 }
 .cardSwipper .card-swiper-slide h3 {
   font-size: 25px;
-  font-weight: 600;
+  font-weight: 800;
 }
-.cardSwipper .card-swiper-slide h3, .cardSwipper .card-swiper-slide p {
+.cardSwipper .card-swiper-slide h3,
+.cardSwipper .card-swiper-slide p {
   margin: 0px 0px 10px;
 }
 .cardSwipper .card-swiper-slide p {
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 500;
 }
 .cardSwipper .card-swiper-slide .links a {
@@ -867,21 +920,21 @@ nav #hamburger > span:not(:last-child) {
   margin-left: 20px;
 }
 .cardSwipper .purpleBg {
-  background-color: #6369D1;
+  background-color: #6369d1;
 }
 .cardSwipper .purpleBg .links a {
   transition: all 300ms ease-in-out;
 }
 .cardSwipper .purpleBg .links a:first-child {
-  color: #6369D1;
+  color: #6369d1;
   background: #fefefe;
   border-color: #fefefe;
 }
 .cardSwipper .purpleBg .links a:first-child i {
-  color: #6369D1;
+  color: #6369d1;
 }
 .cardSwipper .purpleBg .links a:first-child:hover {
-  background: #6369D1;
+  background: #6369d1;
   color: #fefefe;
 }
 .cardSwipper .purpleBg .links a:first-child:hover i {
@@ -889,29 +942,29 @@ nav #hamburger > span:not(:last-child) {
 }
 .cardSwipper .purpleBg .links a:last-child {
   color: #fefefe;
-  background: #6369D1;
+  background: #6369d1;
   border-color: #fefefe;
 }
 .cardSwipper .purpleBg .links a:last-child:hover {
   background: #fefefe;
-  color: #6369D1;
+  color: #6369d1;
 }
 .cardSwipper .pinkBg {
-  background-color: #D163A0;
+  background-color: #d163a0;
 }
 .cardSwipper .pinkBg .links a {
   transition: all 300ms ease-in-out;
 }
 .cardSwipper .pinkBg .links a:first-child {
-  color: #D163A0;
+  color: #d163a0;
   background: #fefefe;
   border-color: #fefefe;
 }
 .cardSwipper .pinkBg .links a:first-child i {
-  color: #D163A0;
+  color: #d163a0;
 }
 .cardSwipper .pinkBg .links a:first-child:hover {
-  background: #D163A0;
+  background: #d163a0;
   color: #fefefe;
 }
 .cardSwipper .pinkBg .links a:first-child:hover i {
@@ -919,32 +972,32 @@ nav #hamburger > span:not(:last-child) {
 }
 .cardSwipper .pinkBg .links a:last-child {
   color: #fefefe;
-  background: #D163A0;
+  background: #d163a0;
   border-color: #fefefe;
 }
 .cardSwipper .pinkBg .links a:last-child:hover {
   background: #fefefe;
-  color: #D163A0;
+  color: #d163a0;
 }
 .cardSwipper .pinkBg .links a:last-child:hover i {
-  color: #D163A0;
+  color: #d163a0;
 }
 .cardSwipper .yellowBg {
-  background-color: #D1CB63;
+  background-color: #d1cb63;
 }
 .cardSwipper .yellowBg .links a {
   transition: all 300ms ease-in-out;
 }
 .cardSwipper .yellowBg .links a:first-child {
-  color: #D1CB63;
+  color: #d1cb63;
   background: #fefefe;
   border-color: #fefefe;
 }
 .cardSwipper .yellowBg .links a:first-child i {
-  color: #D1CB63;
+  color: #d1cb63;
 }
 .cardSwipper .yellowBg .links a:first-child:hover {
-  background: #D1CB63;
+  background: #d1cb63;
   color: #fefefe;
 }
 .cardSwipper .yellowBg .links a:first-child:hover i {
@@ -952,29 +1005,29 @@ nav #hamburger > span:not(:last-child) {
 }
 .cardSwipper .yellowBg .links a:last-child {
   color: #fefefe;
-  background: #D1CB63;
+  background: #d1cb63;
   border-color: #fefefe;
 }
 .cardSwipper .yellowBg .links a:last-child:hover {
   background: #fefefe;
-  color: #D1CB63;
+  color: #d1cb63;
 }
 .cardSwipper .yellowBg .links a:last-child:hover i {
-  color: #D1CB63;
+  color: #d1cb63;
 }
 .cardSwipper .greenBg {
-  background-color: #63D194;
+  background-color: #63d194;
 }
 .cardSwipper .greenBg .links a:first-child {
-  color: #63D194;
+  color: #63d194;
   background: #fefefe;
   border-color: #fefefe;
 }
 .cardSwipper .greenBg .links a:first-child i {
-  color: #63D194;
+  color: #63d194;
 }
 .cardSwipper .greenBg .links a:first-child:hover {
-  background: #63D194;
+  background: #63d194;
   color: #fefefe;
 }
 .cardSwipper .greenBg .links a:first-child:hover i {
@@ -982,39 +1035,84 @@ nav #hamburger > span:not(:last-child) {
 }
 .cardSwipper .greenBg .links a:last-child {
   color: #fefefe;
-  background: #63D194;
+  background: #63d194;
   border-color: #fefefe;
 }
 .cardSwipper .greenBg .links a:last-child:hover {
   background: #fefefe;
-  color: #63D194;
+  color: #63d194;
 }
 .cardSwipper .greenBg .links a:last-child:hover i {
-  color: #63D194;
+  color: #63d194;
+}
+
+.swiper-button-next {
+  background: white;
+  border-radius: 50%;
+  top: 50%;
+  right: 10px;
+  width: 50px;
+  height: 50px;
+  box-shadow: 0px 2px 11px rgb(0 0 0 / 17%);
+
+  &::after {
+    font-size: 1.4rem;
+    content: "";
+  }
+
+  svg {
+    width: 25px;
+  }
+}
+
+.swiper-button-prev {
+  background: white;
+  border-radius: 50%;
+  top: 50%;
+  left: 10px;
+  width: 50px;
+  height: 50px;
+  box-shadow: 0px 2px 11px rgb(0 0 0 / 17%);
+
+  &::after {
+    font-size: 1.4rem;
+    content: "";
+  }
+
+  svg {
+    width: 25px;
+  }
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  display: flex;
+  color: #1e1e1e;
+  @media (max-width: 760px) {
+    width: 30px;
+    height: 30px;
+  }
 }
 @media (max-width: 800px) {
   .cardSwipper {
     width: 90%;
-    height: 67dvh;
+    height: 69dvh;
   }
   .cardSwipper .card-swiper-slide {
-    width: 80% !important;
-    grid-template-columns: repeat(1, 1fr);
+    width: 80.5dvw !important;
+    height: 24rem;
   }
   .cardSwipper .card-swiper-slide h3 {
     font-size: 20px;
     margin: 0px 0px 8px;
   }
-  .cardSwipper .card-swiper-slide .texts {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
+
   .cardSwipper .card-swiper-slide p {
     font-size: 16px;
     margin: 0px 0px 10px;
   }
-  .cardSwipper .card-swiper-slide h3, .cardSwipper .card-swiper-slide p {
+  .cardSwipper .card-swiper-slide h3,
+  .cardSwipper .card-swiper-slide p {
     text-align: center;
   }
   .cardSwipper .card-swiper-slide .links a:last-child {
@@ -1038,7 +1136,7 @@ nav #hamburger > span:not(:last-child) {
   height: 90%;
   width: 90%;
   -o-object-fit: contain;
-     object-fit: contain;
+  object-fit: contain;
 }
 
 .swiper-slide img {
@@ -1046,5 +1144,5 @@ nav #hamburger > span:not(:last-child) {
   width: 100%;
   height: 100%;
   -o-object-fit: cover;
-     object-fit: cover;
-}/*# sourceMappingURL=styles.css.map */
+  object-fit: cover;
+} /*# sourceMappingURL=styles.css.map */

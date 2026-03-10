@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -78,9 +78,7 @@
         <a href="#logos-mobile" class="mobileLink">About Me</a>
         <a href="#projects_route" class="mobileLink">Projects</a>
         <a href="#footer" class="mobileLink">Contact Me</a>
-        <a href="images/cyrilresume.pdf" download class="mobileLink"
-          >Résumé</a
-        >
+        <a href="images/cyrilresume.pdf" download class="mobileLink">Résumé</a>
       </main>
     </div>
 
@@ -118,10 +116,7 @@
             <a href="#footer" class="cta flex"
               >Let's Talk <i class="bx bx-right-arrow-alt"></i
             ></a>
-            <a
-              href="images/cyrilresume.pdf"
-              download
-              class="cta resume flex"
+            <a href="images/cyrilresume.pdf" download class="cta resume flex"
               >My Résumé <i class="bx bx-right-arrow-alt"></i
             ></a>
           </div>
@@ -227,10 +222,7 @@
             <a href="#footer" class="cta flex"
               >Let's Talk <i class="bx bx-right-arrow-alt"></i
             ></a>
-            <a
-              href="images/cyrilresume.pdf"
-              download
-              class="cta resume flex"
+            <a href="images/cyrilresume.pdf" download class="cta resume flex"
               >My Résumé <i class="bx bx-right-arrow-alt"></i
             ></a>
           </div>
@@ -587,8 +579,6 @@
       <main class="flex" style="flex-direction: column">
         <h2>Projects</h2>
 
-        <!-- Swiper -->
-
         <div class="swiper cardSwipper">
           <div class="swiper-wrapper">
             <div class="swiper-slide card-swiper-slide pinkBg">
@@ -864,7 +854,8 @@
                     />
                   </div>
                 </div>
-                <div class="swiper-pagination"></div>
+                <!-- If we need scrollbar -->
+  <div class="swiper-scrollbar"></div>
               </div>
             </div>
 
@@ -907,6 +898,38 @@
                 <div class="swiper-pagination"></div>
               </div>
             </div>
+          </div>
+          <div class="swiper-button-prev">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="w-6 h-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M19.5 12h-15m0 0l6.75 6.75M4.5 12l6.75-6.75"
+              />
+            </svg>
+          </div>
+          <div class="swiper-button-next">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="w-6 h-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"
+              />
+            </svg>
           </div>
         </div>
       </main>
@@ -987,4 +1010,3 @@
     <script src="assets/js/script.js"></script>
   </body>
 </html>
-
